@@ -1,0 +1,6 @@
+MIT License
+
+Copyright (c) 2025 Your Name
+
+Permission is hereby granted...
+(这里你可以直接去 GitHub 上新建仓库时选 MIT License，它会自动帮你生成，所以这个文件可以暂时不手动写)
